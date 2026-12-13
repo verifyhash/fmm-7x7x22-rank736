@@ -1,0 +1,9 @@
+{
+  "title": "Matrix multiplication scheme for 7x7x22 with 736 multiplications",
+  "upload_type": "dataset",
+  "description": "Explicit rational bilinear scheme for the matrix product 7x7x22 using 736 multiplications (catalogue value 738), with an exact zero-dependency verifier.",
+  "creators": [{"name": "VerifyHash"}],
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": ["fast matrix multiplication", "tensor rank", "bilinear complexity"]
+}

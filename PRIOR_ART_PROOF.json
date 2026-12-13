@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-13T10:02:29Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "fmm.univ-lille.fr catalogue (Sedoglavic et al.), ⟨7×7×22:738⟩ = 3×3×11:76 + 2×4×4×11:129 + 4×3×4×11:101 (https://fmm.univ-lille.fr/7x7x22.html). No 7x22x7 or 22x7x7 entries exist (404), and 2×⟨7×7×11:376⟩ = 752. Searches turned up no published non-commutative scheme for ⟨7,7,22⟩ with rank ≤ 736.",
+  "sources_checked": [
+    "https://fmm.univ-lille.fr/7x7x22.html (⟨7×7×22:738⟩)",
+    "https://fmm.univ-lille.fr/7x7x11.html (⟨7×7×11:376⟩, so 2×376=752)",
+    "https://fmm.univ-lille.fr/4x4x12.html (141), https://fmm.univ-lille.fr/3x3x12.html (80), https://fmm.univ-lille.fr/3x4x10.html (92), https://fmm.univ-lille.fr/3x4x12.html (108), https://fmm.univ-lille.fr/4x4x10.html (115, Perminov 2026)",
+    "https://arxiv.org/abs/2603.02398 (Perminov, open flip-graph framework, 2026)",
+    "https://arxiv.org/abs/2510.19787 (Kauers & Wood, meta flip graph)",
+    "https://arxiv.org/abs/2505.05896 (Consequences of the Moosbauer-Poole algorithms)",
+    "https://arxiv.org/abs/2212.01175 (Kauers & Moosbauer, flip graphs)",
+    "https://www.alphaxiv.org/abs/2606.13408 (Solven machine-checkable FMM catalogue)"
+  ]
+}
